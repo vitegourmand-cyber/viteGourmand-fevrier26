@@ -1,0 +1,19 @@
+# Système
+.DS_Store
+Thumbs.db
+
+# Editeurs de code
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Fichiers sensibles
+*.env
+.env
+config_brevo.php
+config_production.php
+code/process/config_brevo.php
+
+# Dossiers inutiles
+node_modules/
